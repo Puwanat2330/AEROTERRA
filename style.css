@@ -1,0 +1,61 @@
+:root {
+    --primary: hsl(195, 80%, 35%);
+    --bg: #f1f5f9;
+    --white: #ffffff;
+}
+/* ใส่ในไฟล์ style.css */
+h2 {
+    font-family: 'Kanit', sans-serif;
+    font-weight: 600;
+    color: #2c3e50; /* สีกรมท่าเข้ม ดูเป็นทางการ */
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    
+    justify-content: center; /* จัดเนื้อหาใน flex ให้อยู่ตรงกลาง */
+    
+    text-align: center;      /* กันเหนียวสำหรับบรรทัดใหม่ */
+    gap: 10px;
+    align-items: center;
+    gap: 10px; /* เว้นระยะห่างจากไอคอน */
+    border-bottom: 2px solid #e0e0e0; /* เส้นขีดใต้จางๆ */
+    padding-bottom: 8px;
+}
+
+
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Sarabun', sans-serif; background: var(--bg); color: #1e293b; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.font-kanit { font-family: 'Kanit', sans-serif; }
+.hidden { display: none !important; }
+
+
+header { background: var(--white); border-bottom: 1px solid #e2e8f0; padding: 15px 0; position: sticky; top: 0; z-index: 100; }
+.navbar { display: flex; justify-content: space-between; align-items: center; }
+.logo { display: flex; align-items: center; gap: 8px; color: var(--primary); font-weight: bold; font-size: 1.4rem; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-item { text-decoration: none; color: #64748b; font-family: 'Kanit'; cursor: pointer; }
+.nav-item.active { color: var(--primary); font-weight: 600; border-bottom: 2px solid var(--primary); }
+
+.btn-lang { border: 1.5px solid var(--primary); background: transparent; color: var(--primary); padding: 5px 15px; border-radius: 8px; cursor: pointer; font-family: 'Kanit'; }
+.btn-lang:hover { background: var(--primary); color: white; }
+
+.hero { text-align: center; padding: 40px 0; }
+.hero h1 { color: var(--primary); font-size: 2.2rem; margin-bottom: 8px; }
+
+.selector-box { background: white; padding: 25px; border-radius: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+.field label { display: block; font-weight: 600; margin-bottom: 8px; color: var(--primary); }
+select { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #cbd5e1; outline: none; font-family: 'Sarabun'; cursor: pointer; }
+
+.tabs-container { display: flex; margin-top: 30px; border-bottom: 1px solid #e2e8f0; }
+.tab-btn { background: none; border: none; padding: 12px 25px; cursor: pointer; font-family: 'Kanit'; color: #64748b; font-size: 1rem; }
+.tab-btn.active { color: var(--primary); border-bottom: 3px solid var(--primary); font-weight: bold; }
+
+.display-panel { background: white; padding: 30px; border-radius: 0 0 20px 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); min-height: 250px; }
+.risk-item { border: 1px solid #f1f5f9; padding: 15px; border-radius: 12px; margin-bottom: 10px; }
+.badge { float: right; padding: 4px 12px; border-radius: 20px; color: white; font-size: 0.8rem; font-weight: bold; }
+.low { background: #16a34a; } .medium { background: #d97706; } .high { background: #dc2626; }
+
+.mock-map { height: 300px; background: #e2e8f0; border-radius: 20px; display: flex; align-items: center; justify-content: center; }
+footer { text-align: center; padding: 40px; color: #94a3b8; font-size: 0.9rem; }

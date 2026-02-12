@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEROTERRA - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Sarabun:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo"><i data-lucide="sprout"></i> <span class="font-kanit">AeroTerra</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#" class="nav-item active" onclick="showPage('home', event)" id="nav-home">หน้าหลัก</a></li>
+                    <li><a href="#" class="nav-item" onclick="showPage('map', event)" id="nav-map">อากาศ/ฝุ่น PM2.5</a></li>
+                    <li><a href="#" class="nav-item" onclick="showPage('stats', event)" id="nav-stats">สมาชิก</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <button class="btn-lang" onclick="toggleLanguage()" id="langBtn">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="page-home" class="container page-view">
+        <section class="hero">
+            <h1 id="txt-title" class="font-kanit">สำรวจสภาพแวดล้อม</h1>
+            <p id="txt-subtitle">เว็บไซต์นี้ทำไว้เพื่อส่งงาน วิชา Innovative</p>
+        </section>
+
+        <section class="selector-box">
+            <div class="field">
+                <label id="lbl-region" class="font-kanit">เลือกภูมิภาค</label>
+                <select id="regionSelect" onchange="updateProvinceOptions()">
+                    <option value="">-- เลือกภาค --</option>
+                </select>
+            </div>
+            <div class="field">
+                <label id="lbl-province" class="font-kanit">เลือกจังหวัด</label>
+                <select id="provinceSelect" onchange="onProvinceChange()" disabled>
+                    <option value="">-- กรุณาเลือกภาคก่อน --</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="tabs-container">
+            <button class="tab-btn active" onclick="switchTab('terrain', event)" id="tab-terrain">ความเสี่ยงภัย</button>
+            <button class="tab-btn" onclick="switchTab('info', event)" id="tab-info">ข้อมูลทั่วไป</button>
+        </div>
+
+        <div id="main-content" class="display-panel">
+            <div class="placeholder">
+                <i data-lucide="map-pin"></i>
+                <p id="txt-placeholder">โปรดเลือกจังหวัดเพื่อดูรายละเอียด</p>
+            </div>
+        </div>
+    </main>
+
+    <main id="page-map" class="container page-view hidden">
+        <section class="hero">
+            <h1 class="font-kanit">รายงานสภาพอากาศและฝุ่น PM2.5</h1>
+            <p>อัปเดตสถานการณ์มลพิษรายจังหวัด</p>
+        </section>
+        <div id="weather-content" class="display-panel">
+            </div>
+    </main>
+
+    <main id="page-stats" class="container page-view hidden">
+        <section class="hero">
+            <h1 class="font-kanit">MEMBERS OF THIS PROJECT GROUP</h1>
+            <p>AEROTERRA</p>
+            <h2>DEVELOPER     : นาย ภูวณัฏฐ์ ยกฉวี      6712022611171 IEAT  </h2>
+                <h2>EXAMINER      : นาย อธิบดี หัสกุลณี      6712022611121 IEAT  </h2>
+                <h2>SECURITY      : นาย ศุภณัฐ วสุธารัฐ     6712022611066 IEAT  </h2>
+                <h2>SOLFWARE EN   : นาย ณัฐภัทร วงศ์ภักดี    6712022611252 IEAT  </h2>
+                <h2>DESIGNER : นาย พลลภัตม์ พัฒนาภรณ์  6712022611236 IEAT  </h2>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>INNOVATIVE TECHNOPRENEURS | PORJECT </p>
+        <!--<p>Innovative Technopreneurs | <a href="https://formspree.io/f/mdalkeok" target="_blank">THANK YOU</a></p>-->
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
